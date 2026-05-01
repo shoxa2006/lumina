@@ -1,0 +1,1 @@
+<?php require_once '../db.php'; $pdo->prepare('DELETE FROM categories WHERE category_id=?')->execute([$_GET['id']]); header('Location: categories.php'); ?>

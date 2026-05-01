@@ -1,0 +1,1 @@
+<?php session_start(); require_once '../db.php'; if($_SESSION['role']!='admin') die; $id=$_GET['id']; $pdo->prepare('DELETE FROM cart_items WHERE user_id=?')->execute([$id]); $pdo->prepare('UPDATE orders SET user_id=NULL WHERE user_id=?')->execute([$id]); $pdo->prepare('DELETE FROM users WHERE user_id=?')->execute([$id]); header('Location: users.php'); ?>

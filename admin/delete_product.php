@@ -1,0 +1,1 @@
+<?php require_once '../db.php'; $pdo->prepare('DELETE FROM products WHERE product_id=?')->execute([$_GET['id']]); header('Location: index.php'); ?>
