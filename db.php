@@ -20,7 +20,7 @@ try {
 
 // Function to get standardized status details
 // Updated getStatusConfig with 'isAdmin' context check
-function getStatusConfig($statusRaw, $isAdmin = false) {
+function getStatusConfig(?string $statusRaw, bool $isAdmin = false) {
     $s = strtolower($statusRaw ?? 'pending');
 
     // 1. DEFAULT: PENDING (Orange)
